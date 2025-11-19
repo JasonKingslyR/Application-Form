@@ -1,0 +1,68 @@
+.header{
+    background-image: url("./bgpic2.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 800px;
+    
+    background-attachment: fixed;
+   
+    
+}
+
+
+
+
+.main{
+    text-align: center;
+}
+
+.formz{
+    text-align: center;
+    
+    padding: 10px;
+   
+    width: 590px;
+    margin: 70px auto;
+    border-radius: 10px;
+    box-shadow: 4px 4px 4px 4px;
+}
+
+
+.form-grp{
+     display: flex;
+     margin-bottom: 15px;
+   
+     
+}
+
+.form-grp label{
+    width: 150px;
+    font-weight: bold;
+    font-family:serif;
+}
+
+
+/* .form-grp label1{
+    width: 150px;
+    font-weight: bold;
+    font-family:serif;
+} */
+
+.form-grp input[type="text"],
+.form-grp input[type="tel"],
+.form-grp input[type="number"]{
+    flex: 1;
+}
+
+.form-grp label2{
+    padding-right: 63px;
+}
+
+.form-grp label3{
+    padding-right: 78px;
+} 
+
+.buttons{
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
