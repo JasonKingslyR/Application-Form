@@ -6,8 +6,11 @@ document.getElementById("submt").addEventListener("click" , function(event){
     let mail=document.getElementById("addr").value;
     let gend=document.getElementById("gender").value;
     let txtarea=document.getElementById("symbs").value;
-    let terms=document.getElementById("addr").value;
+    let terms=document.getElementById("att").value;
     let mednum=document.getElementById("num").value;
+    let dob = document.getElementById("dob").value;
+    let selectedDate = new Date(dob);
+    let today = new Date();
 
     if(fname===""){
         alert("Enter First Name");
@@ -21,8 +24,16 @@ document.getElementById("submt").addEventListener("click" , function(event){
         alert("Enter Mobile Number");
         return;
     }
+    if(phone.length !== 10 || isNaN(phone)){
+        alert("Enter only numbers and 10 digits only!");
+        return;
+    }
      if(mail===""){
         alert("Enter Mail Id");
+        return;
+    }
+    if(!mail.includes("@") || !mail.includes(".")){
+        alert("Invalid E-Mail!");
         return;
     }
      if(gend===""){
@@ -41,6 +52,14 @@ document.getElementById("submt").addEventListener("click" , function(event){
         alert("Enter Medical Number");
         return;
     }
+    if(dob===""){
+        alert("Enter Date of birth");
+        return;
+    }
+    if(selectedDate > today){
+    alert("Date of Birth cannot be a future date!");
+    return;
+}
 
     alert("Submitted Successfully!");
 
